@@ -6,7 +6,7 @@ subtitle: PhD Student in Data Analytics at ESSEC Business School
 
 profile:
   align: right
-  image:
+  image: alberto.jpeg
   image_circular: false
   more_info: >
     <p>ESSEC Business School</p>
