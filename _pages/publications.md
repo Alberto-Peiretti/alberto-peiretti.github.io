@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: Publications
+title: Research
 description:
 nav: true
 nav_order: 2
@@ -13,7 +13,7 @@ nav_order: 2
 
 {% bibliography --query @*[status=preprint] %}
 
-<h2>Published papers</h2>
+<h2>Publications and Accepted articles</h2>
 
 {% bibliography --query @*[status=published] %}
 
