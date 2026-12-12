@@ -5,7 +5,7 @@ permalink: /
 subtitle: PhD Student in Data Analytics at ESSEC Business School
 profile:
   align: right
-  image: prof_pic.jpg
+  image: alberto.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
    <p>ESSEC Business School</p>
