@@ -31,10 +31,6 @@ My research interests lie in Bayesian statistics and statistical
 theory, with a particular focus on the theoretical and computational
 properties of posterior approximations.
 
-I am particularly interested in high-dimensional and semiparametric
-inference, modular Bayesian inference, and the development of
-mathematical tools for studying the accuracy and robustness of
-Bayesian procedures.
 
 ## Research interests
 
