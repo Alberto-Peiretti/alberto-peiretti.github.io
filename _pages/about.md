@@ -12,7 +12,7 @@ profile:
     <p>ESSEC Business School</p>
     <p>Cergy, France</p>
 
-selected_papers: true
+selected_papers: false
 social: true
 
 announcements:
