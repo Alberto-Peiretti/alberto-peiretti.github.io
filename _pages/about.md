@@ -22,7 +22,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a PhD student in Data Analytics at ESSEC Business School, supervised by Miko{\l}aj Kasprzak.
+I am a PhD student in Data Analytics at ESSEC Business School, supervised by Mikołaj Kasprzakk.
 Before starting my PhD, I obtained a Master's degree in
 Stochastics and Data Science, supervised by Pierpaolo De Blasi, and a Bachelor's degree in Mathematics
 from the University of Turin, supervised by Elena Issoglio.
