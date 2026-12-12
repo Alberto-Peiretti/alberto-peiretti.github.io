@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://albertopeiretti.github.io/sitemap.xml
+Sitemap: https://alberto-peiretti.github.io/sitemap.xml
