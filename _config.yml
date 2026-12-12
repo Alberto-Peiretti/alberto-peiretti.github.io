@@ -6,7 +6,7 @@ title: Alberto Peiretti # the website title (if blank, full name will be used in
 first_name: Alberto
 middle_name: 
 last_name: Peiretti
-contact_note: >
+#contact_note: >
  # You can even add a little note about which of these is the best way to reach you.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Personal academic website of Alberto Peiretti,
